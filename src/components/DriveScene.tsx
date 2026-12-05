@@ -11,7 +11,7 @@ export default function DriveScene({ className }: { className?: string }) {
 
   useEffect(() => {
     const scene = document.getElementById('drive-scene');
-    if (!scene) return;
+    if (!scene || typeof IntersectionObserver === 'undefined') return;
     const observer = new IntersectionObserver(([entry]) => setInView(entry.isIntersecting), { threshold: 0.08 });
     observer.observe(scene);
     return () => observer.disconnect();
@@ -91,7 +91,7 @@ export default function DriveScene({ className }: { className?: string }) {
           </g>
         </g>
       </svg>
-      <p className="mt-3 text-center text-xs uppercase tracking-[0.2em] text-white/40">
+      <p className="mt-3 text-center text-xs uppercase tracking-[0.2em] text-white/60">
         {t.extracurricular.sceneTitle} — {t.extracurricular.sceneHint}
       </p>
     </div>

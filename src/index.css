@@ -18,6 +18,15 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Review M-01 (AC-23): scroll-reveal hides sections with opacity-0 until they are seen.
+   When printing nothing is "seen", so show everything. */
+@media print {
+  .opacity-0 {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
 body {
   background-color: #0c0e12;
   font-feature-settings: 'ss01';

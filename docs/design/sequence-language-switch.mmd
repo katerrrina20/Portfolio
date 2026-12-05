@@ -1,0 +1,14 @@
+sequenceDiagram
+    actor V as Visitor
+    participant LS as LanguageSelector
+    participant I as I18nProvider
+    participant LSt as localStorage
+    participant D as document (html lang, title, meta)
+    participant UI as React components
+    V->>LS: click KK / RU / EN
+    LS->>I: setLang(lang)
+    I->>LSt: save chosen language
+    I->>D: set html lang, page title, meta description
+    I->>UI: new texts from kk.json / ru.json / en.json
+    UI-->>V: whole page in the new language, scroll position unchanged
+    Note over V,UI: On the next visit I18nProvider reads localStorage first (AC-07)

@@ -12,7 +12,7 @@ export function useScrollReveal<T extends HTMLElement>() {
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
-    if (prefersReducedMotion()) {
+    if (prefersReducedMotion() || typeof IntersectionObserver === 'undefined') {
       setVisible(true);
       return;
     }
@@ -42,7 +42,7 @@ export function useCountUp(target: number, durationMs = 1400) {
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
-    if (prefersReducedMotion()) {
+    if (prefersReducedMotion() || typeof IntersectionObserver === 'undefined') {
       setValue(target);
       return;
     }

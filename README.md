@@ -102,3 +102,17 @@ Notes: altitudes and dates are real data — never invent them. If a photo file 
 ## Lightweight scene credits
 
 The Section 04 driving scene is an original inline SVG illustration created for this portfolio. It uses flat vector shapes and CSS animation only; it has no external model files, textures, logos, badges, license plates or external car assets. It is intentionally a generic compact crossover rather than a branded vehicle.
+
+### Acceptance criteria added or revised on 5 December 2026
+
+- **AC-03 (revised)** — With reduced motion enabled, the driving scene, the ridge drawing, the marker pulses and the counters show their final static state (the original wording mentioned 3D scenes).
+- **AC-04** — In the Education section, activating the University or School row with mouse or keyboard expands it and announces the state (`aria-expanded`).
+- **AC-05** — In every language, the footer shows a contact link and a privacy statement.
+- **AC-06** — The deployed site contains no phone number, home address, university grade or document scan.
+- **AC-07** — After choosing a language and reloading the page, the same language is still active.
+- **AC-08** — On the deployed site all requests go to the site's own domain.
+- **AC-21** — The three language buttons have different accessible names that start with their visible text ("KK — Қазақша"). *(review A-01)*
+- **AC-22** — Small text has a contrast ratio of at least 4.5:1 (automated check reports no `color-contrast` findings). *(review A-04)*
+- **AC-23** — With JavaScript off, a readable fallback (name, university, notice in three languages, contact link) is shown; when printing, all sections are visible; without `IntersectionObserver` nothing stays hidden. *(review M-01)*
+- **AC-24** — If browser storage is blocked, the site still renders and the language can be switched for the current visit. *(review M-02)*
+- **AC-25** — While the gallery is open, keyboard focus cannot reach the page behind it; after closing, scrolling and focus are restored. *(review A-02, corrected)*

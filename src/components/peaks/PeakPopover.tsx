@@ -172,7 +172,7 @@ export default function PeakPopover({
           ))}
         </div>
       ) : (
-        <p className="mt-3 rounded-lg bg-white/5 px-2 py-2 text-center text-[11px] text-white/40">
+        <p className="mt-3 rounded-lg bg-white/5 px-2 py-2 text-center text-[11px] text-white/60">
           {t.peaks.photoComingSoon}
         </p>
       )}

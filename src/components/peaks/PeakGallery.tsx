@@ -35,10 +35,16 @@ export default function PeakGallery({ peak, peakName, onClose }: Props) {
       if (e.key === 'ArrowRight' && total > 1) next();
     };
     document.addEventListener('keydown', onKey);
+    const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
+    // Review A-02 (AC-25): while the gallery is open the rest of the page is inert, so
+    // Tab and screen readers cannot reach it. The gallery itself lives in a portal outside #root.
+    const root = document.getElementById('root');
+    root?.setAttribute('inert', '');
     return () => {
       document.removeEventListener('keydown', onKey);
-      document.body.style.overflow = '';
+      document.body.style.overflow = previousOverflow;
+      root?.removeAttribute('inert');
     };
   }, [onClose, prev, next, total]);
 

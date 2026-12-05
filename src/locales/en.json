@@ -150,7 +150,7 @@
     "contactLabel": "Email me",
     "email": "kat1erinepierce@gmail.com",
     "privacyTitle": "Privacy",
-    "privacyText": "This site contains no contact phone numbers, home addresses, grades or document scans. It does not use cookies or analytics, and no personal data is collected.",
+    "privacyText": "This site contains no contact phone numbers, home addresses, university grades or document scans. It does not use cookies or analytics, and no personal data is collected. Only your chosen language is remembered, in your own browser's local storage; it is never sent anywhere.",
     "yearLabel": "2026",
     "assignmentNote": "A personal portfolio website created for a Software Engineering assignment."
   },

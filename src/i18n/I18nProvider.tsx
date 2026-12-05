@@ -15,8 +15,13 @@ export const LANGS: Lang[] = ['kk', 'ru', 'en'];
 const STORAGE_KEY = 'portfolio-lang';
 
 function detectLang(): Lang {
-  const saved = localStorage.getItem(STORAGE_KEY);
-  if (saved && saved in dictionaries) return saved as Lang;
+  // Review M-02 (AC-24): storage can be blocked (privacy settings); never let that break the page.
+  try {
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved && saved in dictionaries) return saved as Lang;
+  } catch {
+    /* storage unavailable: use the default language */
+  }
   return 'ru';
 }
 
@@ -33,7 +38,11 @@ export function I18nProvider({ children }: { children: ReactNode }) {
 
   const setLang = useCallback((next: Lang) => {
     setLangState(next);
-    localStorage.setItem(STORAGE_KEY, next);
+    try {
+      localStorage.setItem(STORAGE_KEY, next);
+    } catch {
+      /* storage unavailable: the choice lasts until the page is closed */
+    }
   }, []);
 
   useEffect(() => {

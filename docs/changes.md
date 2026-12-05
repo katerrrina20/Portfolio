@@ -85,3 +85,21 @@ The procedural 3D car did not reach acceptable visual quality. The portfolio is 
 | Evidence for sports claims (E-03c) | The author did not prepare diplomas or protocols; accepted risk. The claims are stated by the author as true | none |
 | UNT score (121) | Kept; the author treats it as an exam result, not a university grade | none |
 | Counter "peaks conquered" (7) | Kept; the lake and the ice grotto are counted as peaks in the common mountaineering sense | none |
+
+## CR-07 — Agentic code review and its outcome (5–6 December 2026)
+
+**Reviewer:** Claude (Anthropic), asked by the author with a fixed prompt (see 03_AI_Evidence). Scope: repository at commit `d6ce082`, four areas: requirements, security, accessibility, maintainability. 16 findings (A-01..A-06, R-01, R-02, S-01..S-03, M-01..M-05). The author checked the findings in the code and decided as follows.
+
+| Finding | Decision | What was done | Verified by |
+|---|---|---|---|
+| A-01 language buttons share one name | **Accepted** | Each button has its own name starting with its visible text, plus `lang` | AC-21; axe: no `label-content-name-mismatch` in kk, ru, en |
+| A-04 low-contrast small text (3.8:1) | **Accepted** | `text-white/40` replaced by `text-white/60` in 4 places | AC-22; axe: no `color-contrast` |
+| R-02 privacy statement inaccurate | **Accepted** | "university grades"; added that only the chosen language is stored in the browser (kk, ru, en); the new Kazakh sentence was shown to the author | text check |
+| M-01 content hidden without JavaScript or scrolling | **Accepted** | Real title and description in `index.html`, `<noscript>` fallback in three languages with the contact link, print rule, guards for a missing `IntersectionObserver` (5 places) | AC-23; tests with JavaScript off, print emulation and observer removed |
+| M-02 unguarded `localStorage` | **Accepted** | Both calls wrapped in `try/catch` | AC-24; test with blocked storage |
+| A-02 no focus trap in the gallery | **Corrected** | The reviewer proposed a focus trap. The author chose to make the rest of the page `inert` while the gallery is open (less code, same effect); the previous body overflow is now restored | AC-25; Tab pressed 8 times never reaches the page; focus returns to the peak |
+| S-02 add a Content-Security-Policy | **Rejected** | No change. Reason: the site loads nothing from other domains, so the gain is small, and a strict policy can break inline styles and animations; there is no time to re-test everything before the deadline | none needed |
+| A-03, A-05, A-06, S-01, S-03, M-03, M-04, M-05 | Deferred | Listed as known limitations | S-01 (HTTPS redirect) to be checked by hand |
+| R-01 criteria split and stale | Deferred, docs only | AC-03 wording corrected and AC-04..AC-08 and AC-21..AC-25 written into README and AGENTS (documentation only, no code) | read the files |
+
+**Regression after the fixes (Chromium, production build):** 17/17 browser checks, gallery positions at 6 screen sizes, ridge geometry check, and 15/15 new tests for the fixes all pass. The two ESLint warnings remain (finding M-05).

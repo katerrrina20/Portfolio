@@ -56,7 +56,7 @@ export default function PeaksSection() {
   /* ---------- scroll parallax: writes a CSS variable, no React re-render ---------- */
 
   useEffect(() => {
-    if (reduced) return;
+    if (reduced || typeof IntersectionObserver === 'undefined') return;
     const el = sectionRef.current;
     if (!el) return;
     let raf = 0;

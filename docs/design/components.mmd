@@ -1,0 +1,23 @@
+flowchart LR
+    main["main.tsx"] --> App
+    App --> I18n["I18nProvider<br/>language state, localStorage,<br/>html lang / title / meta"]
+    I18n --- Loc[("locales<br/>kk.json, ru.json, en.json")]
+    App --> Header --> LangSel["LanguageSelector"]
+    App --> Home
+    App --> Edu["EducationSection"]
+    App --> Acad["AcademicSection"]
+    App --> Sports["SportsSection"]
+    App --> Extra["ExtracurricularSection"]
+    App --> Plans["PlansSection"]
+    App --> Footer --> LangSel
+    Sports --> Peaks["PeaksSection"]
+    Peaks --> Ridge["lib/ridge.ts<br/>deterministic ridge geometry"]
+    Peaks --> Pop["PeakPopover"]
+    Peaks --> Gal["PeakGallery"]
+    Pop --> Thumb["PhotoThumb"]
+    Gal --> Thumb
+    Peaks --> Data[("content/peaks.json<br/>7 peaks")]
+    Home --> Data
+    Extra --> Drive["DriveScene (SVG)"]
+    Edu & Acad & Sports & Extra & Plans --> Sec["Section (shared layout)"]
+    Sec & Home & Drive --> Reveal["hooks/useScrollReveal"]

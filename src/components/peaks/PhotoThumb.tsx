@@ -17,7 +17,7 @@ export default function PhotoThumb({ src, alt, className }: Props) {
   if (failed) {
     return (
       <div
-        className={`flex flex-col items-center justify-center gap-1 rounded-xl bg-white/5 text-white/40 ${className ?? ''}`}
+        className={`flex flex-col items-center justify-center gap-1 rounded-xl bg-white/5 text-white/60 ${className ?? ''}`}
         role="img"
         aria-label={t.peaks.photoComingSoon}
       >

@@ -1,0 +1,17 @@
+sequenceDiagram
+    actor V as Visitor
+    participant M as Peak marker (button)
+    participant PS as PeaksSection
+    participant PP as PeakPopover (portal)
+    participant PG as PeakGallery (portal)
+    V->>M: hover / tap / Tab focus
+    M->>PS: open(slug)
+    PS->>PP: render popover for the peak
+    PP->>M: measure position (viewport coordinates)
+    PP-->>V: popover above the marker, flipped below or clamped if needed
+    V->>PP: press "Open photos" (or Enter on the marker)
+    PS->>PG: render gallery for the peak
+    PG-->>V: photo, next / previous, swipe
+    V->>PG: Esc or close button
+    PG->>PS: onClose
+    PS->>M: focus returns to the marker (AC-11)

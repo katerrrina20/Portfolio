@@ -17,6 +17,7 @@ function Page() {
 
   // FR-08: highlight the section currently on screen
   useEffect(() => {
+    if (typeof IntersectionObserver === 'undefined') return; // the menu simply has no highlight
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {

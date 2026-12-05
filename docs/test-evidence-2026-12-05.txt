@@ -1,4 +1,4 @@
-Browser test run, 5 December 2026 (Chromium via Playwright, final production build)
+Browser test run, 5-6 December 2026 (Chromium via Playwright, final production build)
 
 == Regression run ==
 PASS AC-18/19 desktop 1280 [ru] 20 hover checks (7 peaks x 3 scroll positions, visible markers only): popover fully in viewport
@@ -24,16 +24,35 @@ TOTAL 17 / 17 passed
 
 == Gallery layout, old vs fixed version ==
 FAIL OLD (uploaded version): photo, caption and all buttons fully inside the screen at 6 sizes; page position kept after closing
-   1280x600: img=[256, 323, 1024, 899] cap_bottom=935 vh=600
-   1280x600: after close scrollY 2746->2081, overflow=''
-   1280x800: img=[256, 422, 1024, 998] cap_bottom=1034 vh=800
-   1280x800: after close scrollY 2728->2064, overflow=''
-   1366x650: img=[299, 347, 1067, 923] cap_bottom=959 vh=650
-   1366x650: after close scrollY 2721->2057, overflow=''
-   360x740: img=[16, 391, 344, 637] cap_bottom=673 vh=740
-   360x740: after close scrollY 3663->2871, overflow=''
-   740x360: img=[16, 201, 724, 732] cap_bottom=768 vh=360
-   740x360: after close scrollY 2718->2044, overflow=''
-   1920x900: img=[576, 472, 1344, 1048] cap_bottom=1084 vh=900
-   1920x900: after close scrollY 2778->2114, overflow=''
+   1280x600: img=[256, 321, 1024, 897] cap_bottom=933 vh=600
+   1280x600: after close scrollY 2746->2083, overflow=''
+   1280x800: img=[256, 423, 1024, 999] cap_bottom=1035 vh=800
+   1280x800: after close scrollY 2728->2063, overflow=''
+   1366x650: img=[299, 345, 1067, 921] cap_bottom=957 vh=650
+   1366x650: after close scrollY 2721->2059, overflow=''
+   360x740: img=[16, 390, 344, 636] cap_bottom=672 vh=740
+   360x740: after close scrollY 3663->2872, overflow=''
+   740x360: img=[16, 202, 724, 733] cap_bottom=769 vh=360
+   740x360: after close scrollY 2718->2043, overflow=''
+   1920x900: img=[576, 471, 1344, 1047] cap_bottom=1083 vh=900
+   1920x900: after close scrollY 2778->2115, overflow=''
 PASS NEW (fixed): photo, caption and all buttons fully inside the screen at 6 sizes; page position kept after closing
+
+== Review-fix tests (A-01, A-02, A-04, M-01, M-02) ==
+PASS A-01 [kk] language buttons: distinct names that start with the visible text, lang set — ['KK — Қазақша', 'RU — Русский', 'EN — English']
+PASS A-01/A-04 [kk] axe: no label-content-name-mismatch, no color-contrast — remaining axe findings: ['heading-order', 'region']
+PASS [kk] no page errors — []
+PASS A-01 [ru] language buttons: distinct names that start with the visible text, lang set — ['KK — Қазақша', 'RU — Русский', 'EN — English']
+PASS A-01/A-04 [ru] axe: no label-content-name-mismatch, no color-contrast — remaining axe findings: ['heading-order', 'region']
+PASS [ru] no page errors — []
+PASS A-01 [en] language buttons: distinct names that start with the visible text, lang set — ['KK — Қазақша', 'RU — Русский', 'EN — English']
+PASS A-01/A-04 [en] axe: no label-content-name-mismatch, no color-contrast — remaining axe findings: ['heading-order', 'region']
+PASS [en] no page errors — []
+PASS A-02 gallery open: #root is inert, Tab never reaches the page behind (8 presses), still inert after next photo — inert=True focus_in_root=[False, False, False, False, False, False, False, False] after_next=True
+PASS A-02 after closing: inert removed, scrolling restored, focus back on the peak — [False, '', 'kumbel']
+PASS M-01 JavaScript off: readable fallback with name, university, notice in 3 languages and contact link — title='Екатерина Фомичёва — Портфолио'
+PASS M-01 print: every hidden-until-scrolled block is visible — 20 blocks with opacity-0, not visible: 0
+PASS M-01 no IntersectionObserver: page renders, nothing stays hidden, no errors — errors=[] hidden_sections=0
+PASS M-02 storage blocked: page still renders and the language can be switched — errors=[]
+
+TOTAL 15 / 15 passed

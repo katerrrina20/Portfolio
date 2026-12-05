@@ -33,7 +33,7 @@ export default function Footer() {
 
         <div className="flex flex-col items-start gap-4 md:items-end">
           <LanguageSelector />
-          <p className="text-xs leading-relaxed text-white/40 md:text-right">
+          <p className="text-xs leading-relaxed text-white/60 md:text-right">
             © {t.footer.yearLabel} — {t.footer.assignmentNote}
           </p>
         </div>
