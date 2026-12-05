@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* NFR-02: respect user reduced-motion preference for CSS animations too (AC-03) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0c0e12;
+  font-feature-settings: 'ss01';
+}
+
+@keyframes peak-pulse {
+  0% {
+    transform: scale(0.6);
+    opacity: 0.9;
+  }
+  70% {
+    transform: scale(2);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+.drive-scene-active .drive-road-dashes {
+  animation: drive-road 3.2s linear infinite;
+}
+
+.drive-scene-active .drive-wheel {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: drive-wheel 1.1s linear infinite;
+}
+
+.drive-scene-active .drive-silhouette-back {
+  animation: drive-parallax-back 8s ease-in-out infinite alternate;
+}
+
+.drive-scene-active .drive-silhouette-front {
+  animation: drive-parallax-front 5s ease-in-out infinite alternate;
+}
+
+@keyframes drive-road {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-160px);
+  }
+}
+
+@keyframes drive-wheel {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes drive-parallax-back {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-18px);
+  }
+}
+
+@keyframes drive-parallax-front {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-30px);
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "peaks": [
+    {
+      "slug": "kumbel",
+      "altitude": 3180,
+      "dates": ["2026-09-13"],
+      "photos": ["photos/peaks/kumbel1.webp", "photos/peaks/kumbel2.webp", "photos/peaks/kumbel3.jpg"],
+      "name": { "kk": "Күмбел шыңы", "ru": "Пик Кумбель", "en": "Kumbel Peak" }
+    },
+    {
+      "slug": "big-almaty-lake",
+      "altitude": 2510,
+      "dates": ["2026-09-06", "2025-09-27"],
+      "photos": ["photos/peaks/lake1.webp", "photos/peaks/lake2.webp", "photos/peaks/lake3.webp"],
+      "name": { "kk": "Үлкен Алматы көлі", "ru": "Большое Алматинское озеро", "en": "Big Almaty Lake" }
+    },
+    {
+      "slug": "big-almaty-peak",
+      "altitude": 3680,
+      "dates": ["2026-10-11"],
+      "photos": ["photos/peaks/big_peak.webp", "photos/peaks/big_peak2.webp"],
+      "name": { "kk": "Үлкен Алматы шыңы", "ru": "Пик Большой Алматинский", "en": "Big Almaty Peak" }
+    },
+    {
+      "slug": "tuyuksu-grotto",
+      "altitude": 3450,
+      "dates": ["2026-01-24"],
+      "photos": ["photos/peaks/grot1.webp", "photos/peaks/grot2.jpg", "photos/peaks/grot3.webp"],
+      "name": { "kk": "Тұйықсу мұз гроты", "ru": "Ледовый грот Туюксу", "en": "Tuyuksu Ice Grotto" }
+    },
+    {
+      "slug": "chimbulachk",
+      "altitude": 3450,
+      "dates": ["2025-09-07"],
+      "photos": ["photos/peaks/chim1.webp", "photos/peaks/chim2.webp", "photos/peaks/chim3.webp"],
+      "name": { "kk": "Шымбұлақ шыңы", "ru": "Пик Чимбулачка", "en": "Chimbulachk Peak" }
+    },
+    {
+      "slug": "furmanov",
+      "altitude": 3053,
+      "dates": ["2025-09-07"],
+      "photos": ["photos/peaks/furmanov.webp"],
+      "name": { "kk": "Фурманов тауы", "ru": "Гора Фурманова", "en": "Furmanov Mountain" }
+    },
+    {
+      "slug": "panorama",
+      "altitude": 3260,
+      "dates": ["2025-04-27"],
+      "photos": ["photos/peaks/panorama1.webp", "photos/peaks/panorama2.webp"],
+      "name": { "kk": "Панорама шыңы", "ru": "Пик Панорама", "en": "Panorama Peak" }
+    }
+  ]
+}

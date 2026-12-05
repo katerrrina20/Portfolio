@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "title": "Ekaterina Fomichyova — Portfolio",
+    "description": "Personal portfolio of Ekaterina Fomichyova, 3rd-year Information Systems student at KBTU: education, academic and sports achievements, extracurricular activities and plans."
+  },
+  "nav": {
+    "menuLabel": "Menu",
+    "closeLabel": "Close",
+    "home": "Home",
+    "sections": [
+      { "number": "01", "title": "Education" },
+      { "number": "02", "title": "Academic achievements" },
+      { "number": "03", "title": "Sports achievements" },
+      { "number": "04", "title": "Extracurricular activities" },
+      { "number": "05", "title": "Plans for study and career" }
+    ]
+  },
+  "language": {
+    "label": "Language",
+    "kk": "KK",
+    "ru": "RU",
+    "en": "EN"
+  },
+  "home": {
+    "greeting": "Hello, I am",
+    "name": "Ekaterina Fomichyova",
+    "role": "3rd-year student, Information Systems",
+    "university": "KBTU — Kazakh-British Technical University",
+    "intro": "I study information systems, do athletics, explore the mountains of Almaty, and plan a career in IT. Welcome to my portfolio.",
+    "scrollCta": "Explore the sections",
+    "stats": {
+      "unt": { "value": 121, "suffix": "", "label": "UNT points" },
+      "countries": { "value": 9, "suffix": "", "label": "countries visited" },
+      "peaks": { "suffix": "", "label": "peaks conquered" },
+      "years": { "value": 8, "suffix": "", "label": "years in athletics" }
+    }
+  },
+  "education": {
+    "heading": "Education",
+    "lead": "Two stages of my learning path — university and school.",
+    "universityTitle": "University",
+    "university": {
+      "name": "Kazakh-British Technical University (KBTU)",
+      "detail": "Major: Information Systems, 3rd year of study."
+    },
+    "schoolTitle": "School",
+    "school": {
+      "name": "Gymnasium No. 1, Kokshetau",
+      "detail": "Studied for 11 years."
+    },
+    "expandHint": "Expand",
+    "collapseHint": "Collapse"
+  },
+  "academic": {
+    "heading": "Academic achievements",
+    "lead": "Olympiads, hackathons and the UNT, plus the skills I have built along the way.",
+    "achievementsTitle": "Achievements",
+    "achievements": [
+      "Actively participated in computer science hackathons and Olympiads at school.",
+      "Passed the UNT with 121 points in the core subjects of computer science and mathematics.",
+      "Actively participate in group projects at university."
+    ],
+    "skillsTitle": "Programming languages",
+    "skills": ["Python", "C++", "Java", "JavaScript"]
+  },
+  "sports": {
+    "heading": "Sports achievements",
+    "lead": "Athletics: eight years of training and competitions at national level.",
+    "counters": [
+      { "value": 8, "suffix": "", "label": "years in professional athletics" },
+      { "value": 4, "suffix": "", "label": "republic championship titles" },
+      { "value": 10, "suffix": " km", "label": "international races" }
+    ],
+    "story": [
+      "I was professionally engaged in athletics for 8 years and competed in national competitions — first for the Akmola region, and later for the national team of Almaty.",
+      "I am a four-time winner of the republic championship. I competed at distances of 100 m, 200 m, 400 m and in high jump.",
+      "In 2025–2026 I took part in the international 10-kilometer races in Almaty and Turkestan, as well as in the half marathon in St. Petersburg."
+    ]
+  },
+  "peaks": {
+    "heading": "My peaks",
+    "lead": "The mountains of the Almaty region I have conquered. Hover, tap or press Enter on a peak to see photos and details.",
+    "altitude": "Altitude",
+    "meters": "m",
+    "date": "Date",
+    "photosLabel": "Photos",
+    "openGalleryHint": "Press Enter to open the photo gallery",
+    "popoverHint": "Open photos",
+    "photoComingSoon": "Photo coming soon",
+    "galleryLabel": "Photo gallery",
+    "closeLabel": "Close gallery",
+    "closePopoverLabel": "Close",
+    "prevLabel": "Previous photo",
+    "nextLabel": "Next photo",
+    "photoOf": "Photo"
+  },
+  "extracurricular": {
+    "heading": "Extracurricular activities",
+    "lead": "Sport, mountains, physics, travel and driving.",
+    "items": [
+      {
+        "title": "Active lifestyle",
+        "text": "I keep developing physically: I go out for runs and do strength exercises in the gym."
+      },
+      {
+        "title": "Mountains",
+        "text": "I like going to the mountains. I have visited Big Almaty Peak, Furmanov Peak, Kumbel Peak and completed the Small Almaty circumnavigation."
+      },
+      {
+        "title": "Physics",
+        "text": "I am fond of physics and study it on my own."
+      },
+      {
+        "title": "Travel",
+        "text": "I travel a lot with my relatives and have already visited 9 countries."
+      },
+      {
+        "title": "Driving",
+        "text": "I passed my driving license exam in 2025 and drive a car."
+      }
+    ],
+    "sceneTitle": "Drive scene",
+    "sceneHint": "Animated flat illustration",
+    "driveSceneAlt": "A compact crossover driving along a road in a flat animated scene"
+  },
+  "plans": {
+    "heading": "Plans for study and career",
+    "lead": "Where I am heading next.",
+    "items": [
+      {
+        "title": "Internship now",
+        "text": "I am actively looking for internships in my specialty and am preparing for an interview for a summer internship at an international IT company."
+      },
+      {
+        "title": "Master's degree in Europe",
+        "text": "After finishing KBTU, I plan to enroll in a master's programme in Europe and gain experience of studying abroad."
+      },
+      {
+        "title": "Field of study",
+        "text": "I am thinking of continuing in information technology or switching my focus to quantum engineering or artificial intelligence."
+      },
+      {
+        "title": "Career in Kazakhstan",
+        "text": "After my studies, I plan to look for a job in Kazakhstan."
+      }
+    ]
+  },
+  "footer": {
+    "contactTitle": "Contact",
+    "contactLabel": "Email me",
+    "email": "kat1erinepierce@gmail.com",
+    "privacyTitle": "Privacy",
+    "privacyText": "This site contains no contact phone numbers, home addresses, grades or document scans. It does not use cookies or analytics, and no personal data is collected.",
+    "yearLabel": "2026",
+    "assignmentNote": "A personal portfolio website created for a Software Engineering assignment."
+  },
+  "a11y": {
+    "skipToContent": "Skip to content",
+    "langSwitchLabel": "Switch site language"
+  }
+}

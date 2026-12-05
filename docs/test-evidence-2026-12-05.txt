@@ -1,0 +1,39 @@
+Browser test run, 5 December 2026 (Chromium via Playwright, final production build)
+
+== Regression run ==
+PASS AC-18/19 desktop 1280 [ru] 20 hover checks (7 peaks x 3 scroll positions, visible markers only): popover fully in viewport
+PASS kk date uses Kazakh month names (no "M10") — Үлкен Алматы шыңы |  | Биіктігі: 3680 м |  | Күні: 2026 ж. 11 қазан |  | Фотосуреттерді ашу
+PASS AC-18/19 desktop 1280 [kk] 20 hover checks (7 peaks x 3 scroll positions, visible markers only): popover fully in viewport
+PASS AC-18/19 desktop 1280 [en] 20 hover checks (7 peaks x 3 scroll positions, visible markers only): popover fully in viewport
+highest-peak popover rect: {'l': 365, 't': 120, 'r': 605, 'b': 333, 'vw': 1280, 'vh': 800}
+PASS AC-17 every marker centre within 1.5 viewBox units of a ridge vertex (its summit) — worst offset 0.05 units
+PASS AC-11 Enter opens gallery, Esc closes it, focus returns to the peak — dialogs 1->0, focus=kumbel
+PASS popover opens on keyboard focus
+PASS Esc closes the popover
+PASS AC-09 pointer can travel from the marker onto the popover without it closing
+PASS popover 'open photos' button opens the gallery
+PASS AC-10/AC-18 mobile 360 [ru]: tap opens bottom sheet fully inside the viewport for all 7 peaks
+PASS NFR-01 mobile 360 [ru]: no horizontal page scroll — [360, 360]
+PASS AC-10/AC-18 mobile 360 [kk]: tap opens bottom sheet fully inside the viewport for all 7 peaks
+PASS NFR-01 mobile 360 [kk]: no horizontal page scroll — [360, 360]
+PASS AC-10/AC-18 mobile 360 [en]: tap opens bottom sheet fully inside the viewport for all 7 peaks
+PASS NFR-01 mobile 360 [en]: no horizontal page scroll — [360, 360]
+PASS reduced motion: ridge fully drawn at once, no pulsing markers — dashoffset=0, pulse elements=0
+
+TOTAL 17 / 17 passed
+
+== Gallery layout, old vs fixed version ==
+FAIL OLD (uploaded version): photo, caption and all buttons fully inside the screen at 6 sizes; page position kept after closing
+   1280x600: img=[256, 323, 1024, 899] cap_bottom=935 vh=600
+   1280x600: after close scrollY 2746->2081, overflow=''
+   1280x800: img=[256, 422, 1024, 998] cap_bottom=1034 vh=800
+   1280x800: after close scrollY 2728->2064, overflow=''
+   1366x650: img=[299, 347, 1067, 923] cap_bottom=959 vh=650
+   1366x650: after close scrollY 2721->2057, overflow=''
+   360x740: img=[16, 391, 344, 637] cap_bottom=673 vh=740
+   360x740: after close scrollY 3663->2871, overflow=''
+   740x360: img=[16, 201, 724, 732] cap_bottom=768 vh=360
+   740x360: after close scrollY 2718->2044, overflow=''
+   1920x900: img=[576, 472, 1344, 1048] cap_bottom=1084 vh=900
+   1920x900: after close scrollY 2778->2114, overflow=''
+PASS NEW (fixed): photo, caption and all buttons fully inside the screen at 6 sizes; page position kept after closing
